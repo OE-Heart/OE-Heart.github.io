@@ -1,13 +1,13 @@
 metadata:
-  last_updated: '2026-12-09 10:54:09'
+  last_updated: '2026-12-11 14:41:53'
 author:
   name: "Yixin Ou (\u6B27\u7FCC\u6615)"
-  citedby: 1843
+  citedby: 1844
 papers:
   QVTr5dQAAAAJ:u-x6o8ySG0sC:
     title: 'Reasoning with Language Model Prompting: A Survey'
     year: '2022'
-    citations: 566
+    citations: 567
   QVTr5dQAAAAJ:qjMakFHDy7sC:
     title: 'Llms for knowledge graph construction and reasoning: Recent capabilities
       and future opportunities'
