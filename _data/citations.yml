@@ -1,22 +1,22 @@
 metadata:
-  last_updated: '2026-12-13 12:59:21'
+  last_updated: '2026-12-15 19:16:53'
 author:
   name: "Yixin Ou (\u6B27\u7FCC\u6615)"
-  citedby: 1850
+  citedby: 1855
 papers:
   QVTr5dQAAAAJ:u-x6o8ySG0sC:
     title: 'Reasoning with Language Model Prompting: A Survey'
     year: '2022'
-    citations: 568
+    citations: 570
   QVTr5dQAAAAJ:qjMakFHDy7sC:
     title: 'Llms for knowledge graph construction and reasoning: Recent capabilities
       and future opportunities'
     year: '2024'
-    citations: 656
+    citations: 657
   QVTr5dQAAAAJ:Tyk-4Ss8FVUC:
     title: 'KnowAgent: Knowledge-Augmented Planning for LLM-Based Agents'
     year: '2024'
-    citations: 179
+    citations: 181
   QVTr5dQAAAAJ:2osOgNQ5qMEC:
     title: 'OceanGPT: A Large Language Model for Ocean Science Tasks'
     year: '2023'
